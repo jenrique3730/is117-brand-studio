@@ -1,0 +1,126 @@
+.directions-intro {
+  padding: 3rem 0 2rem;
+}
+
+.directions-intro h1 {
+  margin: 0.7rem 0;
+}
+
+.direction-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.direction {
+  padding: 1rem;
+  border: 1px solid #cbd0ca;
+  background: #fff;
+  color: #151816;
+}
+
+.preview {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 310px;
+  gap: 1rem;
+  margin: 0.9rem 0 1rem;
+  padding: clamp(1rem, 3vw, 2rem);
+  background: #edf0e8;
+  overflow: hidden;
+}
+
+.preview-copy {
+  position: relative;
+  z-index: 1;
+  max-width: 58%;
+}
+
+.preview-copy .eyebrow {
+  color: #526c23;
+  font-size: 0.56rem;
+}
+
+.preview-copy h2 {
+  margin: 0.7rem 0;
+  font-size: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.preview-copy p:not(.eyebrow) {
+  margin-bottom: 0.8rem;
+  font-size: 0.8rem;
+}
+
+.preview-copy a {
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.preview img {
+  width: min(46%, 230px);
+  flex: 0 0 auto;
+}
+
+.annotation {
+  display: grid;
+  gap: 0.6rem;
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+.annotation h2 {
+  font-size: 1.2rem;
+}
+
+.postmodern {
+  background: #271d1c;
+  color: #fff8ec;
+}
+
+.postmodern .preview {
+  background: #ee5838;
+}
+
+.postmodern .preview-copy {
+  padding: 0.8rem;
+  background: #fff1de;
+  color: #271d1c;
+  box-shadow: 8px 8px 0 #c5f267;
+}
+
+.postmodern .preview-copy .eyebrow {
+  color: #8f321e;
+}
+
+.postmodern .preview img {
+  transform: rotate(7deg);
+  filter: drop-shadow(8px 8px 0 #271d1c);
+}
+
+.sticker {
+  position: absolute;
+  z-index: 2;
+  top: 1rem;
+  right: 1rem;
+  padding: 0.45rem;
+  background: #c5f267;
+  color: #18200e;
+  font-size: 0.65rem;
+  font-weight: 900;
+  transform: rotate(-10deg);
+}
+
+.decision-note {
+  margin: 1.5rem 0 3rem;
+  padding: 1rem;
+  border-left: 4px solid #597a17;
+  background: #fff;
+  line-height: 1.6;
+}
+
+@media (width <= 800px) {
+  .direction-grid {
+    grid-template-columns: 1fr;
+  }
+}

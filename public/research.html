@@ -1,179 +1,556 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Research behind the FORME T-shirt brand: competitor observations, audience choice, positioning, visual direction, and usability questions.">
-  <title>Research — FORME Brand Studio</title>
-  <link rel="stylesheet" href="styles.css">
-  <style>
-    .research-hero{padding:4.5rem 0 3rem;border-bottom:1px solid var(--color-line)}
-    .research-hero h1{margin-top:1rem;max-width:900px}
-    .research-hero .lead{max-width:700px;margin-top:1.4rem;color:var(--color-muted);font-size:1.05rem}
-    .research-section{display:grid;grid-template-columns:minmax(190px,.7fr) 1.5fr;gap:3rem;padding:3.5rem 0;border-bottom:1px solid var(--color-line)}
-    .research-section h2{font-size:clamp(1.8rem,3vw,2.8rem)}
-    .research-kicker{font: .7rem var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--color-accent)}
-    .research-content{min-width:0}
-    .research-content p,.research-content li{font-size:.92rem}
-    .research-content p+p{margin-top:.8rem}
-    .research-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
-    .research-card{border:1px solid var(--color-line);padding:1.25rem;background:var(--color-soft)}
-    .research-card h3{font-size:1.2rem;margin:.5rem 0}
-    .research-card .number{font: .68rem var(--font-mono);color:var(--color-accent)}
-    .research-card a{overflow-wrap:anywhere}
-    .research-note{padding:1rem 1.2rem;border-left:3px solid var(--color-accent);background:var(--color-soft);margin-top:1.2rem}
-    .research-table{width:100%;border-collapse:collapse;font-size:.85rem;margin-top:1rem}
-    .research-table th,.research-table td{text-align:left;vertical-align:top;padding:.8rem;border-bottom:1px solid var(--color-line)}
-    .research-table th{color:var(--color-accent);font: .68rem var(--font-mono);text-transform:uppercase}
-    .research-list{padding-left:1.2rem}
-    .research-list li+li{margin-top:.6rem}
-    .pending{display:inline-block;border:1px solid var(--color-accent);padding:.2rem .55rem;font: .65rem var(--font-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--color-accent)}
-    .research-footer{padding:2rem 0 4rem;color:var(--color-muted);font-size:.78rem}
-    @media(max-width:800px){.research-section{grid-template-columns:1fr;gap:1.2rem}.research-grid{grid-template-columns:1fr}.research-hero{padding-top:3rem}.research-table{display:block;overflow-x:auto}}
-  </style>
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header wrap">
-    <a class="brand-link" href="index.html" aria-label="FORME storefront home"><img class="wordmark" src="assets/wordmark.svg" alt="FORME" width="175" height="26"></a>
-    <nav class="main-nav" aria-label="Main navigation">
-      <a class="nav-link" href="index.html">Shop</a>
-      <a class="nav-link" href="styleguide.html">Style guide</a>
-      <a class="nav-link" href="studio.html">Studio</a>
-      <a class="nav-link" href="research.html" aria-current="page">Research</a>
-    </nav>
-    <span class="micro-label">IS117 / Research</span>
-  </header>
-  <main id="main" class="wrap">
-    <section class="research-hero">
-      <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> FORME / Brand research</p>
-      <h1>Made for the work.<br>Designed for everyday.</h1>
-      <p class="lead">This research explains the audience and positioning behind FORME, a fitness and lifestyle T-shirt concept. The goal is to make a simple white tee feel relevant to people who train and also want clothing that fits into the rest of their day.</p>
-      <p class="field-help">Website observations checked December 15, 2026.</p>
-    </section>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Research behind the FORME T-shirt brand: competitor observations, audience choice, positioning, visual direction, and usability questions."
+    />
+    <title>Research — FORME Brand Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      .research-hero {
+        padding: 4.5rem 0 3rem;
+        border-bottom: 1px solid var(--color-line);
+      }
+      .research-hero h1 {
+        margin-top: 1rem;
+        max-width: 900px;
+      }
+      .research-hero .lead {
+        max-width: 700px;
+        margin-top: 1.4rem;
+        color: var(--color-muted);
+        font-size: 1.05rem;
+      }
+      .research-section {
+        display: grid;
+        grid-template-columns: minmax(190px, 0.7fr) 1.5fr;
+        gap: 3rem;
+        padding: 3.5rem 0;
+        border-bottom: 1px solid var(--color-line);
+      }
+      .research-section h2 {
+        font-size: clamp(1.8rem, 3vw, 2.8rem);
+      }
+      .research-kicker {
+        font: 0.7rem var(--font-mono);
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--color-accent);
+      }
+      .research-content {
+        min-width: 0;
+      }
+      .research-content p,
+      .research-content li {
+        font-size: 0.92rem;
+      }
+      .research-content p + p {
+        margin-top: 0.8rem;
+      }
+      .research-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+      }
+      .research-card {
+        border: 1px solid var(--color-line);
+        padding: 1.25rem;
+        background: var(--color-soft);
+      }
+      .research-card h3 {
+        font-size: 1.2rem;
+        margin: 0.5rem 0;
+      }
+      .research-card .number {
+        font: 0.68rem var(--font-mono);
+        color: var(--color-accent);
+      }
+      .research-card a {
+        overflow-wrap: anywhere;
+      }
+      .research-note {
+        padding: 1rem 1.2rem;
+        border-left: 3px solid var(--color-accent);
+        background: var(--color-soft);
+        margin-top: 1.2rem;
+      }
+      .research-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.85rem;
+        margin-top: 1rem;
+      }
+      .research-table th,
+      .research-table td {
+        text-align: left;
+        vertical-align: top;
+        padding: 0.8rem;
+        border-bottom: 1px solid var(--color-line);
+      }
+      .research-table th {
+        color: var(--color-accent);
+        font: 0.68rem var(--font-mono);
+        text-transform: uppercase;
+      }
+      .research-list {
+        padding-left: 1.2rem;
+      }
+      .research-list li + li {
+        margin-top: 0.6rem;
+      }
+      .pending {
+        display: inline-block;
+        border: 1px solid var(--color-accent);
+        padding: 0.2rem 0.55rem;
+        font: 0.65rem var(--font-mono);
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--color-accent);
+      }
+      .research-footer {
+        padding: 2rem 0 4rem;
+        color: var(--color-muted);
+        font-size: 0.78rem;
+      }
+      @media (max-width: 800px) {
+        .research-section {
+          grid-template-columns: 1fr;
+          gap: 1.2rem;
+        }
+        .research-grid {
+          grid-template-columns: 1fr;
+        }
+        .research-hero {
+          padding-top: 3rem;
+        }
+        .research-table {
+          display: block;
+          overflow-x: auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="brand-link" href="index.html" aria-label="FORME storefront home"
+        ><img
+          class="wordmark"
+          src="assets/wordmark.svg"
+          alt="FORME"
+          width="175"
+          height="26"
+      /></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Shop</a>
+        <a class="nav-link" href="styleguide.html">Style guide</a>
+        <a class="nav-link" href="studio.html">Studio</a>
+        <a class="nav-link" href="research.html" aria-current="page"
+          >Research</a
+        >
+      </nav>
+      <span class="micro-label">IS117 / Research</span>
+    </header>
+    <main id="main" class="wrap">
+      <section class="research-hero">
+        <p class="eyebrow">
+          <span class="status-dot" aria-hidden="true"></span> FORME / Brand
+          research
+        </p>
+        <h1>Made for the work.<br />Designed for everyday.</h1>
+        <p class="lead">
+          This research explains the audience and positioning behind FORME, a
+          fitness and lifestyle T-shirt concept. The goal is to make a simple
+          white tee feel relevant to people who train and also want clothing
+          that fits into the rest of their day.
+        </p>
+        <p class="field-help">
+          Website observations checked December 15, 2026.
+        </p>
+      </section>
 
-    <section class="research-section" aria-labelledby="competitors">
-      <div><p class="research-kicker">01 / Market scan</p><h2 id="competitors">Three clothing websites</h2></div>
-      <div class="research-content">
-        <p>I reviewed three official U.S. clothing websites that sell T-shirts. I focused on how each site describes the product, organizes choices, and communicates who the clothing is for. These are observations of the websites, not customer interviews.</p>
-        <div class="research-grid">
-          <article class="research-card">
-            <span class="number">01 / EVERYDAY BASICS</span>
-            <h3>UNIQLO</h3>
-            <p>UNIQLO presents T-shirts as everyday essentials. Its category page organizes options by fabric, sleeve length, and fit, and describes comfort and easy layering. This makes it easier for shoppers to compare practical basics.</p>
-            <p><a href="https://www.uniqlo.com/us/en/men/tops/t-shirts" target="_blank" rel="noopener">Original T-shirt page ↗</a></p>
-          </article>
-          <article class="research-card">
-            <span class="number">02 / SPORT PERFORMANCE</span>
-            <h3>Nike</h3>
-            <p>Nike frames its men's training tops around workouts and performance. The page lets shoppers filter by activity, fit, size, and product type, while product names highlight training technologies such as Dri-FIT. The message is focused on function during exercise.</p>
-            <p><a href="https://www.nike.com/w/mens-training-gym-tops-t-shirts-58jtoz9om13za7hplznik1" target="_blank" rel="noopener">Original training tops page ↗</a></p>
-          </article>
-          <article class="research-card">
-            <span class="number">03 / FITNESS LIFESTYLE</span>
-            <h3>Gymshark</h3>
-            <p>Gymshark connects gym clothing with confidence, fit, and personal style. Its page groups shirts into compression, muscle, regular, and oversized fits, and describes pieces for both workouts and rest days. This connects training with identity and everyday wear.</p>
-            <p><a href="https://www.gymshark.com/collections/t-shirts-tops/mens" target="_blank" rel="noopener">Original men's T-shirts page ↗</a></p>
-          </article>
+      <section class="research-section" aria-labelledby="competitors">
+        <div>
+          <p class="research-kicker">01 / Market scan</p>
+          <h2 id="competitors">Three clothing websites</h2>
         </div>
-        <div class="research-note"><strong>What I learned:</strong> UNIQLO makes everyday versatility easy to understand, Nike makes workout function clear, and Gymshark combines gym identity with personal style. FORME can learn from all three without copying their logos, wording, or product claims.</div>
-      </div>
-    </section>
-
-    <section class="research-section" aria-labelledby="positioning">
-      <div><p class="research-kicker">02 / Positioning</p><h2 id="positioning">Two ways to present the same tee</h2></div>
-      <div class="research-content">
-        <table class="research-table">
-          <thead><tr><th>Approach</th><th>Message and look</th><th>Strength / risk</th></tr></thead>
-          <tbody>
-            <tr><td><strong>Performance-first</strong></td><td>Lead with training, movement, and athletic function. Use energetic workout imagery and clear performance details.</td><td>Strong for serious gym shoppers. Risk: the shirt may seem useful only at the gym, and claims must be proven.</td></tr>
-            <tr><td><strong>Training-to-everyday lifestyle</strong></td><td>Connect the discipline of training with daily life. Use clean product presentation, confident short copy, and a versatile visual identity.</td><td>Relevant to people who move between workouts and everyday activities. Risk: the message can feel too general unless the audience is clear.</td></tr>
-          </tbody>
-        </table>
-        <p><strong>Chosen direction:</strong> Training-to-everyday lifestyle. It matches the selected primary audience: people who work out and also wear athletic clothing in everyday life. FORME should feel focused and confident without making the shirt sound like a piece of specialized equipment.</p>
-        <p>The current storefront uses the line “Made for the work. Designed for everyday.” The product shown remains the same plain white T-shirt in the comparison. No material, fit, sustainability, or performance claims are added because those product facts have not been supplied.</p>
-      </div>
-    </section>
-
-    <section class="research-section" aria-labelledby="audiences">
-      <div><p class="research-kicker">03 / Audience</p><h2 id="audiences">Who should FORME speak to?</h2></div>
-      <div class="research-content">
-        <div class="research-grid">
-          <article class="research-card">
-            <span class="number">PRIMARY / SELECTED</span>
-            <h3>Everyday active person</h3>
-            <p><strong>Situation:</strong> Works out during the week and needs clothing that also feels appropriate for errands, school, or meeting friends.</p>
-            <p><strong>Goal:</strong> One simple style that fits an active routine.</p>
-            <p><strong>Concern:</strong> Does the brand feel wearable outside the gym?</p>
-            <p><strong>Page should clarify:</strong> FORME is a fitness and lifestyle identity, not only a gym uniform.</p>
-            <p><span class="pending">Hypothesis — test with a classmate</span></p>
-          </article>
-          <article class="research-card">
-            <span class="number">SECONDARY / CONTRAST</span>
-            <h3>Dedicated gym trainee</h3>
-            <p><strong>Situation:</strong> Trains regularly and looks for clothing that fits a focused gym identity.</p>
-            <p><strong>Goal:</strong> Feel confident and prepared during training.</p>
-            <p><strong>Concern:</strong> Is the product actually designed for training, or is it only a lifestyle look?</p>
-            <p><strong>Page should clarify:</strong> The brand's fitness inspiration while avoiding unsupported technical promises.</p>
-            <p><span class="pending">Hypothesis — test with a classmate</span></p>
-          </article>
+        <div class="research-content">
+          <p>
+            I reviewed three official U.S. clothing websites that sell T-shirts.
+            I focused on how each site describes the product, organizes choices,
+            and communicates who the clothing is for. These are observations of
+            the websites, not customer interviews.
+          </p>
+          <div class="research-grid">
+            <article class="research-card">
+              <span class="number">01 / EVERYDAY BASICS</span>
+              <h3>UNIQLO</h3>
+              <p>
+                On the Uniqlo U Crew Neck T-Shirt page, a shopper can select
+                from multiple colors and sizes from XXS to 3XL. The page
+                describes heavyweight cotton jersey and regular fit, and gives
+                care and return details. Practical product facts are easy to
+                locate.
+              </p>
+              <p>
+                <a
+                  href="https://www.uniqlo.com/us/en/products/E422992-000/00?colorDisplayCode=09&sizeDisplayCode=003"
+                  target="_blank"
+                  rel="noopener"
+                  >Original Crew Neck T-shirt page ↗</a
+                >
+              </p>
+            </article>
+            <article class="research-card">
+              <span class="number">02 / SPORT PERFORMANCE</span>
+              <h3>Nike</h3>
+              <p>
+                Nike's men's training-top page groups products around Training
+                &amp; Gym and lets shoppers narrow by product type, activity,
+                fit, size, color, and price. Product names identify training
+                styles such as Dri-FIT. The presentation foregrounds workout use
+                and comparison controls.
+              </p>
+              <p>
+                <a
+                  href="https://www.nike.com/w/mens-training-gym-tops-t-shirts-58jtoz9om13za7hplznik1"
+                  target="_blank"
+                  rel="noopener"
+                  >Original training tops page ↗</a
+                >
+              </p>
+            </article>
+            <article class="research-card">
+              <span class="number">03 / FITNESS LIFESTYLE</span>
+              <h3>Gymshark</h3>
+              <p>
+                Gymshark connects gym clothing with confidence, fit, and
+                personal style. Its page groups shirts into compression, muscle,
+                regular, and oversized fits, and describes pieces for both
+                workouts and rest days. This connects training with identity and
+                everyday wear.
+              </p>
+              <p>
+                <a
+                  href="https://www.gymshark.com/collections/t-shirts-tops/mens"
+                  target="_blank"
+                  rel="noopener"
+                  >Original men's T-shirts page ↗</a
+                >
+              </p>
+            </article>
+          </div>
+          <div class="research-note">
+            <strong>What I learned:</strong> UNIQLO makes material and sizing
+            details visible, Nike emphasizes functional filtering, and Gymshark
+            groups shirts by fit and activity. This supports showing the FORME
+            offer and purchase controls clearly; it does not show whether a
+            shopper would buy FORME.
+          </div>
         </div>
-        <div class="research-note"><strong>Why I chose the primary audience:</strong> This group connects both sides of the FORME message. It gives the page a clear reason to talk about training while showing that the brand belongs in everyday life too. The audience choice is a design decision, not proof that customers already prefer it.</div>
-      </div>
-    </section>
+      </section>
 
-    <section class="research-section" aria-labelledby="design">
-      <div><p class="research-kicker">04 / Design connection</p><h2 id="design">From research to page choices</h2></div>
-      <div class="research-content">
-        <p><strong>Brand personality:</strong> disciplined, confident, and versatile. The brand voice should sound direct and motivating, but not aggressive or exaggerated.</p>
-        <p><strong>Visual direction:</strong> The current FORME storefront uses a minimal layout, strong typography, a dark background, and a bright accent color. This keeps attention on the shirt and the message instead of filling the page with decoration. It is a modern, restrained direction that supports a training-to-everyday identity.</p>
-        <p><strong>Alternative direction considered:</strong> A more expressive, graphic-heavy athletic style could use oversized lettering, energetic color blocks, and louder campaign visuals. That could appeal to shoppers who want gym clothing to make a bold statement, but it could distract from the simple white tee and the everyday audience.</p>
-        <p><strong>Design choice:</strong> Keep the restrained FORME direction for the first version. Use the product image, clear headline, visible size choices, and concise product explanation to help visitors understand the offer.</p>
-      </div>
-    </section>
+      <section class="research-section" aria-labelledby="positioning">
+        <div>
+          <p class="research-kicker">02 / Positioning</p>
+          <h2 id="positioning">Two ways to present the same tee</h2>
+        </div>
+        <div class="research-content">
+          <table class="research-table">
+            <thead>
+              <tr>
+                <th>Approach</th>
+                <th>Message and look</th>
+                <th>Strength / risk</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Performance-first</strong></td>
+                <td>
+                  Lead with training, movement, and athletic function. Use
+                  energetic workout imagery and clear performance details.
+                </td>
+                <td>
+                  Strong for serious gym shoppers. Risk: the shirt may seem
+                  useful only at the gym, and claims must be proven.
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Training-to-everyday lifestyle</strong></td>
+                <td>
+                  Connect the discipline of training with daily life. Use clean
+                  product presentation, confident short copy, and a versatile
+                  visual identity.
+                </td>
+                <td>
+                  Relevant to people who move between workouts and everyday
+                  activities. Risk: the message can feel too general unless the
+                  audience is clear.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <p>
+            <strong>Chosen direction:</strong> Training-to-everyday lifestyle.
+            It matches the selected primary audience: people who work out and
+            also wear athletic clothing in everyday life. FORME should feel
+            focused and confident without making the shirt sound like a piece of
+            specialized equipment.
+          </p>
+          <p>
+            The current storefront uses the line “Made for the work. Designed
+            for everyday.” The product shown remains the same plain white
+            T-shirt in the comparison. No material, fit, sustainability, or
+            performance claims are added because those product facts have not
+            been supplied.
+          </p>
+        </div>
+      </section>
 
-    <section class="research-section" aria-labelledby="persuasion">
-      <div><p class="research-kicker">05 / Ethical persuasion</p><h2 id="persuasion">Persuade without misleading</h2></div>
-      <div class="research-content">
-        <ol class="research-list">
-          <li><strong>Transparency:</strong> The storefront labels the $28 price as a fictional demo price and explains that the page does not take orders or payments. This helps visitors understand what the site is and prevents a classroom prototype from pretending to be a real store.</li>
-          <li><strong>Visitor control:</strong> Visitors choose a size before adding the shirt to the temporary demo bag. If they skip the choice, the page explains what is missing. The visitor can also empty the bag. These controls make the interaction understandable and voluntary.</li>
-        </ol>
-        <p>FORME should not use fake reviews, countdowns, limited-stock messages, unsupported performance claims, or invented customer stories. Persuasion should come from a clear identity and honest information.</p>
-      </div>
-    </section>
+      <section class="research-section" aria-labelledby="audiences">
+        <div>
+          <p class="research-kicker">03 / Audience</p>
+          <h2 id="audiences">Who should FORME speak to?</h2>
+        </div>
+        <div class="research-content">
+          <div class="research-grid">
+            <article class="research-card">
+              <span class="number">PRIMARY / SELECTED</span>
+              <h3>Everyday active person</h3>
+              <p>
+                <strong>Situation:</strong> Works out during the week and needs
+                clothing that also feels appropriate for errands, school, or
+                meeting friends.
+              </p>
+              <p>
+                <strong>Goal:</strong> One simple style that fits an active
+                routine.
+              </p>
+              <p>
+                <strong>Concern:</strong> Does the brand feel wearable outside
+                the gym?
+              </p>
+              <p>
+                <strong>Page should clarify:</strong> FORME is a fitness and
+                lifestyle identity, not only a gym uniform.
+              </p>
+              <p>
+                <span class="pending">Hypothesis — test with a classmate</span>
+              </p>
+            </article>
+            <article class="research-card">
+              <span class="number">SECONDARY / CONTRAST</span>
+              <h3>Dedicated gym trainee</h3>
+              <p>
+                <strong>Situation:</strong> Trains regularly and looks for
+                clothing that fits a focused gym identity.
+              </p>
+              <p>
+                <strong>Goal:</strong> Feel confident and prepared during
+                training.
+              </p>
+              <p>
+                <strong>Concern:</strong> Is the product actually designed for
+                training, or is it only a lifestyle look?
+              </p>
+              <p>
+                <strong>Page should clarify:</strong> The brand's fitness
+                inspiration while avoiding unsupported technical promises.
+              </p>
+              <p>
+                <span class="pending">Hypothesis — test with a classmate</span>
+              </p>
+            </article>
+          </div>
+          <div class="research-note">
+            <strong>Why I chose the primary audience:</strong> This group
+            connects both sides of the FORME message. It gives the page a clear
+            reason to talk about training while showing that the brand belongs
+            in everyday life too. The audience choice is a design decision, not
+            proof that customers already prefer it.
+          </div>
+        </div>
+      </section>
 
-    <section class="research-section" aria-labelledby="peer">
-      <div><p class="research-kicker">06 / Peer research</p><h2 id="peer">What still needs testing?</h2></div>
-      <div class="research-content">
-        <p><span class="pending">Not completed yet</span></p>
-        <p>A real classmate needs to open the FORME storefront without a long explanation. I will ask them:</p>
-        <ol class="research-list">
-          <li>“Who do you think this brand is for?”</li>
-          <li>“What makes you think that?”</li>
-          <li>“Would you expect this shirt to be mainly for the gym or also for everyday wear?”</li>
-          <li>“What information would you need before deciding whether to choose this shirt?”</li>
-        </ol>
-        <p><strong>Record after the test:</strong> Classmate name, date, their exact description of the audience, what part of the page led them to that answer, one confusing point, and the change (or reason for no change).</p>
-        <p><strong>Current assumption:</strong> The headline and clean layout communicate an active lifestyle. This is still an assumption until someone outside the project explains the audience back in their own words.</p>
-      </div>
-    </section>
+      <section class="research-section" aria-labelledby="design">
+        <div>
+          <p class="research-kicker">04 / Design connection</p>
+          <h2 id="design">From research to page choices</h2>
+        </div>
+        <div class="research-content">
+          <p>
+            <strong>Brand personality:</strong> disciplined, confident, and
+            versatile. The brand voice should sound direct and motivating, but
+            not aggressive or exaggerated.
+          </p>
+          <p>
+            <strong>Visual direction:</strong> The current FORME storefront uses
+            a minimal layout, strong typography, a dark background, and a bright
+            accent color. This keeps attention on the shirt and the message
+            instead of filling the page with decoration. It is a modern,
+            restrained direction that supports a training-to-everyday identity.
+          </p>
+          <p>
+            <strong>Alternative direction considered:</strong> A more
+            expressive, graphic-heavy athletic style could use oversized
+            lettering, energetic color blocks, and louder campaign visuals. That
+            could appeal to shoppers who want gym clothing to make a bold
+            statement, but it could distract from the simple white tee and the
+            everyday audience.
+          </p>
+          <p>
+            <strong>Design choice:</strong> Keep the restrained FORME direction
+            for the first version. Use the product image, clear headline,
+            visible size choices, and concise product explanation to help
+            visitors understand the offer.
+          </p>
+        </div>
+      </section>
 
-    <section class="research-section" aria-labelledby="sources">
-      <div><p class="research-kicker">07 / Sources</p><h2 id="sources">Original pages and limits</h2></div>
-      <div class="research-content">
-        <ul class="research-list">
-          <li>UNIQLO. “Men's T-Shirts.” <a href="https://www.uniqlo.com/us/en/men/tops/t-shirts" target="_blank" rel="noopener">uniqlo.com/us/en/men/tops/t-shirts</a>. Checked December 15, 2026.</li>
-          <li>Nike. “Men's Training & Gym Tops & T-Shirts.” <a href="https://www.nike.com/w/mens-training-gym-tops-t-shirts-58jtoz9om13za7hplznik1" target="_blank" rel="noopener">nike.com training tops</a>. Checked December 15, 2026.</li>
-          <li>Gymshark. “Men's Gym Tops & T-Shirts.” <a href="https://www.gymshark.com/collections/t-shirts-tops/mens" target="_blank" rel="noopener">gymshark.com men's T-shirts</a>. Checked December 15, 2026.</li>
-        </ul>
-        <p class="research-note">This is a small visual and messaging review of three live category pages. It does not measure sales, prove customer preferences, or establish that one brand performs better than another. Product details and prices can change; the pages should be reopened before final submission if the assignment is submitted later.</p>
+      <section class="research-section" aria-labelledby="persuasion">
+        <div>
+          <p class="research-kicker">05 / Ethical persuasion</p>
+          <h2 id="persuasion">Persuade without misleading</h2>
+        </div>
+        <div class="research-content">
+          <ol class="research-list">
+            <li>
+              <strong>Transparency:</strong> The storefront labels the $28 price
+              as a fictional demo price and explains that the page does not take
+              orders or payments. This helps visitors understand what the site
+              is and prevents a classroom prototype from pretending to be a real
+              store.
+            </li>
+            <li>
+              <strong>Visitor control:</strong> Visitors choose a size before
+              adding the shirt to the temporary demo bag. If they skip the
+              choice, the page explains what is missing. The visitor can also
+              empty the bag. These controls make the interaction understandable
+              and voluntary.
+            </li>
+          </ol>
+          <p>
+            The A/B order simulation adds a size/quantity choice and repeats it
+            in the order summary. This supports commitment and consistency by
+            keeping the visitor's selections visible and changeable. The FORME
+            identity also uses Unity: it describes a training-to-everyday
+            routine so a visitor can decide whether that shared identity fits.
+            These are hypotheses about clarity and connection, not claims of
+            proven sales lift. Do not use fake reviews, countdowns,
+            limited-stock messages, unsupported performance claims, or invented
+            customer stories.
+          </p>
+        </div>
+      </section>
+
+      <section class="research-section" aria-labelledby="peer">
+        <div>
+          <p class="research-kicker">06 / Peer research</p>
+          <h2 id="peer">What still needs testing?</h2>
+        </div>
+        <div class="research-content">
+          <p><span class="pending">Not completed yet</span></p>
+          <p>
+            A real classmate needs to open the FORME storefront without a long
+            explanation. I will ask them:
+          </p>
+          <ol class="research-list">
+            <li>“Who do you think this brand is for?”</li>
+            <li>“What makes you think that?”</li>
+            <li>
+              “Would you expect this shirt to be mainly for the gym or also for
+              everyday wear?”
+            </li>
+            <li>
+              “What information would you need before deciding whether to choose
+              this shirt?”
+            </li>
+          </ol>
+          <p>
+            <strong>Record after the test:</strong> Classmate name, date, their
+            exact description of the audience, what part of the page led them to
+            that answer, one confusing point, and the change (or reason for no
+            change).
+          </p>
+          <p>
+            <strong>Current assumption:</strong> The headline and clean layout
+            communicate an active lifestyle. This is still an assumption until
+            someone outside the project explains the audience back in their own
+            words.
+          </p>
+          <p>
+            <strong>Feedback status:</strong> A response attributed to Konrad
+            was provided in a private chat, but the source-open activity, date,
+            and GitHub feedback issue are not recorded here. Re-open the Target
+            source with Konrad and confirm the wording and date before
+            presenting it as completed peer evidence.
+          </p>
+        </div>
+      </section>
+
+      <section class="research-section" aria-labelledby="sources">
+        <div>
+          <p class="research-kicker">07 / Sources</p>
+          <h2 id="sources">Original pages and limits</h2>
+        </div>
+        <div class="research-content">
+          <ul class="research-list">
+            <li>
+              UNIQLO. “Crew Neck T-Shirt.”
+              <a
+                href="https://www.uniqlo.com/us/en/products/E422992-000/00?colorDisplayCode=09&sizeDisplayCode=003"
+                target="_blank"
+                rel="noopener"
+                >uniqlo.com/us/en/products/E422992-000</a
+              >. Checked December 15, 2026.
+            </li>
+            <li>
+              Nike. “Men's Training &amp; Gym Tops &amp; T-Shirts.”
+              <a
+                href="https://www.nike.com/w/mens-training-gym-tops-t-shirts-58jtoz9om13za7hplznik1"
+                target="_blank"
+                rel="noopener"
+                >nike.com training tops</a
+              >. Checked December 15, 2026.
+            </li>
+            <li>
+              Gymshark. “Men's Gym Tops &amp; T-Shirts.”
+              <a
+                href="https://www.gymshark.com/collections/t-shirts-tops/mens"
+                target="_blank"
+                rel="noopener"
+                >gymshark.com men's T-shirts</a
+              >. Checked December 15, 2026.
+            </li>
+          </ul>
+          <p class="research-note">
+            This is a small visual and messaging review of three live category
+            pages. It does not measure sales, prove customer preferences, or
+            establish that one brand performs better than another. Product
+            details and prices can change; the pages should be reopened before
+            final submission if the assignment is submitted later.
+          </p>
+        </div>
+      </section>
+      <div class="research-footer">
+        <p>
+          FORME / IS117 Brand Studio ·
+          <a href="index.html">View storefront</a> ·
+          <a href="styleguide.html">View style guide</a> ·
+          <a href="studio.html">View studio brief</a> ·
+          <a href="design-directions.html">Design directions</a> ·
+          <a href="ab-check.html">Store comparison</a>
+        </p>
+        <p>
+          Research draft created with AI assistance. The student should review
+          the observations, complete the classmate test, and make the final
+          submission decisions.
+        </p>
       </div>
-    </section>
-    <div class="research-footer">
-      <p>FORME / IS117 Brand Studio · <a href="index.html">View storefront</a> · <a href="styleguide.html">View style guide</a> · <a href="studio.html">View studio brief</a></p>
-      <p>Research draft created with AI assistance. The student should review the observations, complete the classmate test, and make the final submission decisions.</p>
-    </div>
-  </main>
-</body>
+    </main>
+  </body>
 </html>

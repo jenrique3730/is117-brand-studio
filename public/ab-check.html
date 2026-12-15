@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="FORME T-shirt store versions, comparison protocol, source notes, and pending peer test."
+    />
+    <title>FORME / Compare Store A and Store B</title>
+    <link rel="stylesheet" href="store-versions.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to comparison</a>
+    <header class="site-head">
+      <a class="wordmark" href="index.html" aria-label="FORME home"
+        >FORME<span>.</span></a
+      >
+      <nav aria-label="Main navigation">
+        <a href="research.html">Research</a><a href="store-a.html">Build A</a
+        ><a href="store-b.html">Build B</a
+        ><a href="ab-check.html" aria-current="page">A/B notes</a>
+      </nav>
+      <span class="edition">COMPARE / TEST</span>
+    </header>
+    <main id="main" class="page">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">SAME SHIRT / SAME FLOW</p>
+          <h1>Two storefront directions.<br />One purchase task.</h1>
+          <p class="intro">
+            Both versions use the same white T-shirt concept, $28 fictional demo
+            price, sizes, quantity rules, fake-information fields,
+            order-reference logic, and order history.
+          </p>
+          <p>
+            <a class="text-link" href="store-a.html">Open Build A ↗</a> ·
+            <a class="text-link" href="store-b.html">Open Build B ↗</a>
+          </p>
+        </div>
+        <figure class="shirt-stage">
+          <img
+            src="assets/white-shirt.svg"
+            alt="Plain white crew-neck T-shirt concept"
+            width="520"
+            height="520"
+          />
+          <figcaption>Same product data in both builds</figcaption>
+        </figure>
+      </section>
+      <section class="product-grid">
+        <article class="product-copy">
+          <p class="eyebrow">BUILD A / RESTRAINED</p>
+          <h2>Make the steps easy to scan.</h2>
+          <p>
+            Build A uses a straight grid, restrained color, and clear
+            information order. A shopper sees the product, offer, size,
+            quantity, total, and next action in predictable places. The approach
+            is intended to help someone complete a practical shopping task
+            without hunting for controls.
+          </p>
+          <p>
+            <strong>Reference:</strong> Josef Müller-Brockmann,
+            <em>Poster for a concert at Tonhalle Zürich</em> (1953), held by
+            MoMA. The preview borrows the idea of a strong grid and clear
+            hierarchy, not the poster artwork.
+            <a
+              href="https://www.moma.org/collection/works/6257"
+              target="_blank"
+              rel="noopener"
+              >Open the MoMA collection record ↗</a
+            >
+          </p>
+          <p>
+            <strong>Risk:</strong> a quiet layout may feel generic or fail to
+            communicate FORME's training-to-everyday personality.
+          </p>
+          <a class="button" href="store-a.html">Try Build A</a>
+        </article>
+        <article class="product-copy">
+          <p class="eyebrow">BUILD B / EXPRESSIVE</p>
+          <h2>Give the brand more visual energy.</h2>
+          <p>
+            Build B layers a bold color block, tilted product stage, and a short
+            graphic burst around the same content. The intended effect is a more
+            memorable fitness-lifestyle identity while retaining visible
+            purchase controls.
+          </p>
+          <p>
+            <strong>Reference:</strong> Ettore Sottsass,
+            <em>Carlton Room Divider</em> (1981), manufactured by Memphis,
+            Milan, in MoMA's collection. MoMA describes postmodernism as mixing
+            earlier and popular styles; the preview uses layered color and shape
+            as a restrained web interpretation.
+            <a
+              href="https://www.moma.org/collection/works/292736"
+              target="_blank"
+              rel="noopener"
+              >Open the MoMA collection record ↗</a
+            >
+            ·
+            <a
+              href="https://www.moma.org/collection/terms/postmodernism"
+              target="_blank"
+              rel="noopener"
+              >MoMA on postmodernism ↗</a
+            >
+          </p>
+          <p>
+            <strong>Risk:</strong> extra visual layers may compete with the
+            order form or make the page harder to scan.
+          </p>
+          <a class="button" href="store-b.html">Try Build B</a>
+        </article>
+      </section>
+      <section class="history" aria-labelledby="protocol-title">
+        <div>
+          <p class="eyebrow">CHECK PLAN</p>
+          <h2 id="protocol-title">Run the same task in both.</h2>
+          <p>
+            Use a classmate's fake information only. Do not collect real names,
+            addresses, payment details, or contact data. The simulated page
+            saves order reference, size, quantity, and total locally; it makes
+            no network order.
+          </p>
+          <ol>
+            <li>Open one version without coaching.</li>
+            <li>Choose a size and quantity of 2. Confirm the total is $56.</li>
+            <li>
+              Try submitting with no size and then with quantity 0; confirm no
+              order is saved and the page explains the issue.
+            </li>
+            <li>
+              Use the provided fake values: “Demo Customer” and
+              “customer@example.test.” Place one order.
+            </li>
+            <li>
+              Copy the reference and total, reload the same version, and locate
+              the saved order in history.
+            </li>
+            <li>
+              Repeat the task in the other version with the same fake values and
+              compare where the shopper hesitates.
+            </li>
+          </ol>
+        </div>
+        <div class="history-panel">
+          <h2>Current evidence</h2>
+          <ul>
+            <li class="history-order">
+              <strong>Local verification</strong
+              ><span
+                >Formatting, lint, and 7 server checks passed. A real browser
+                check confirmed totals, order history after reload, and clearing
+                history in each version. I checked missing-size validation in A
+                and invalid-quantity validation in B. Playwright's automated
+                browser suite could not launch Chromium in this environment. No
+                classmate test has been run.</span
+              >
+            </li>
+            <li class="history-order">
+              <strong>Real classmate comparison</strong
+              ><span
+                >Not completed. Record reviewer, date, hesitations, chosen
+                build, and reason after a real uncoached session.</span
+              >
+            </li>
+            <li class="history-order">
+              <strong>Chosen version</strong
+              ><span
+                >Provisional: A is easier to scan; this is a design hypothesis
+                until a classmate compares both.</span
+              >
+            </li>
+          </ul>
+          <p class="demo-warning">
+            Do not report a classmate test or retest until it actually happens.
+            The task needs a real participant and a second try after a change.
+          </p>
+        </div>
+      </section>
+      <section class="history" aria-labelledby="research-to-feature">
+        <div>
+          <p class="eyebrow">OBSERVATION → CHOICE</p>
+          <h2 id="research-to-feature">Why show the controls early?</h2>
+        </div>
+        <div>
+          <p>
+            On Nike's official men's training tops page, shoppers can filter by
+            activity, size, fit, and product type. Gymshark's men's page
+            likewise organizes tops by fit and activity. That observation led to
+            a direct FORME form with size and quantity visible beside the
+            product details. It does not prove that a particular shopper will
+            buy this shirt.
+          </p>
+          <p>
+            <strong>Assumption to test:</strong> an active person who wears
+            training clothes beyond the gym will understand the FORME message
+            and value a quick size-and-order path. Ask the classmate to explain
+            the offer before they start, then note whether the layout helps them
+            find size, total, and saved order.
+          </p>
+          <p>
+            Sources checked Dec. 15, 2026:
+            <a
+              href="https://www.nike.com/w/mens-training-gym-tops-t-shirts-58jtoz9om13za7hplznik1"
+              target="_blank"
+              rel="noopener"
+              >Nike official category ↗</a
+            >
+            ·
+            <a
+              href="https://www.gymshark.com/collections/t-shirts-tops/mens"
+              target="_blank"
+              rel="noopener"
+              >Gymshark official category ↗</a
+            >
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-foot">
+      <span>FORME / IS117 prototype</span
+      ><span>Peer observations still required</span
+      ><a href="research.html">Back to research ↗</a>
+    </footer>
+  </body>
+</html>
